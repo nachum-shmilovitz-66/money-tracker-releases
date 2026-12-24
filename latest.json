@@ -1,4 +1,4 @@
 {
-  "version": "0.1.18",
-  "notes": "Locks after 5 minutes without activity; choose the time in Settings. Better spending categories."
+  "version": "0.1.20",
+  "notes": "New Forecast and Reports pages: your expected bank balance for the next two months, and which bank and card files are missing."
 }
