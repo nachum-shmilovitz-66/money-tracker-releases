@@ -1,4 +1,4 @@
 {
-  "version": "0.1.15",
-  "notes": "No GitHub token needed any more. New versions are installed with Appdeck."
+  "version": "0.1.18",
+  "notes": "Locks after 5 minutes without activity; choose the time in Settings. Better spending categories."
 }
