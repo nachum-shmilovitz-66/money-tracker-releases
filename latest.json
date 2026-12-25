@@ -1,4 +1,4 @@
 {
-  "version": "0.1.25",
-  "notes": "Update the app without signing in, and the same update screens as in the other apps."
+  "version": "0.1.26",
+  "notes": "After an update, the app shows once what changed since the version you had."
 }
