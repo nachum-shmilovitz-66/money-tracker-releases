@@ -1,4 +1,4 @@
 {
-  "version": "0.1.26",
-  "notes": "After an update, the app shows once what changed since the version you had."
+  "version": "0.1.28",
+  "notes": "Choose the period of the transactions: 1, 2, 3 or 6 months, 1 year, or your own dates."
 }
