@@ -1,4 +1,4 @@
 {
-  "version": "0.1.29",
-  "notes": "Send feedback, in Settings or before you sign in. Your bank data is never added by itself."
+  "version": "0.1.30",
+  "notes": "Transactions: a Development tools filter with the cost per month, and 5 months in the period choice."
 }
