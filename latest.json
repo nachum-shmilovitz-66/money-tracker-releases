@@ -1,4 +1,4 @@
 {
-  "version": "0.1.30",
-  "notes": "Transactions: a Development tools filter with the cost per month, and 5 months in the period choice."
+  "version": "0.1.31",
+  "notes": "Move from month to month with one tap; the period you chose, the filters and the search now stay."
 }
